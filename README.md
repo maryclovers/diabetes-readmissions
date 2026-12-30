@@ -38,4 +38,4 @@ python -m pytest
 
 The tests make up patients where I already know the right answer, and check that the method finds it when the simple comparison gets it wrong. Every number on this page is in `results.json`.
 
-Built by Clovers Akitoye with AI-assisted development. The data is [Diabetes 130-US Hospitals](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008) from the UCI repository, CC BY 4.0, with names already removed. It comes from [Strack and colleagues, 2014](https://doi.org/10.1155/2014/781670), who looked at the same question a different way.
+Built by Clovers Akitoye. The data is [Diabetes 130-US Hospitals](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008) from the UCI repository, CC BY 4.0, with names already removed. It comes from [Strack and colleagues, 2014](https://doi.org/10.1155/2014/781670), who looked at the same question a different way.
