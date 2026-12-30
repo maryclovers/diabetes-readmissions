@@ -73,6 +73,11 @@ def prepare(stays):
     return p
 
 
+def logistic(x, y):
+    """the tight tolerance matters. with the usual one it stopped before it had settled, and doing the study again in R is how I found out."""
+    return LogisticRegression(max_iter=2000, C=1e4, solver="newton-cholesky", tol=1e-8).fit(x, y)
+
+
 def as_numbers(p, extra=()):
     return pd.get_dummies(p[BEFORE + list(extra)], columns=[c for c in BEFORE if p[c].dtype == object or not pd.api.types.is_numeric_dtype(p[c])], drop_first=True).astype(float)
 
@@ -83,7 +88,7 @@ def scaled(x):
 
 def weights(x, checked):
     """how likely was each person to be tested? unlikely ones who were tested count for more, and the other way round."""
-    chance = LogisticRegression(max_iter=2000, C=1e4).fit(x, checked).predict_proba(x)[:, 1]
+    chance = logistic(x, checked).predict_proba(x)[:, 1]
     w = np.where(checked == 1, checked.mean() / chance, (1 - checked.mean()) / (1 - chance))
     return np.clip(w, None, np.quantile(w, 0.995)), chance
 
@@ -96,7 +101,7 @@ def weighted_difference(back, checked, w):
 def by_regression(x, checked, back):
     """a second way. fit one model, then ask it about everybody tested and everybody not tested."""
     both = np.column_stack([checked, x])
-    model = LogisticRegression(max_iter=2000, C=1e4).fit(both, back)
+    model = logistic(both, back)
     tested, untested = both.copy(), both.copy()
     tested[:, 0], untested[:, 0] = 1, 0
     return model.predict_proba(tested)[:, 1].mean() - model.predict_proba(untested)[:, 1].mean()
