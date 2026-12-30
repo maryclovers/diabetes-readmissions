@@ -1,0 +1,82 @@
+{
+ "steps": [
+  [
+   "Hospital stays in the file",
+   101766
+  ],
+  [
+   "First stay for each patient",
+   71518
+  ],
+  [
+   "Left alive and not to a hospice",
+   69973
+  ],
+  [
+   "Had gone home, and not a newborn",
+   69962
+  ]
+ ],
+ "crude_tested": 0.08393677489683096,
+ "crude_untested": 0.09098548644058894,
+ "crude_difference": -0.007048711543757982,
+ "main": {
+  "people": 69962,
+  "tested": 12843,
+  "tested_back": 0.08727551674577838,
+  "untested_back": 0.09019209679505437,
+  "difference": -0.002916580049275988,
+  "low": -0.008251570791938168,
+  "high": 0.0024956081150073165,
+  "ratio": 0.9676625762908762,
+  "ratio_low": 0.9093345493388896,
+  "ratio_high": 1.0278751648708941
+ },
+ "by_regression": -0.003534908146215779,
+ "with_stay": {
+  "people": 69962,
+  "tested": 12843,
+  "tested_back": 0.08604697574036516,
+  "untested_back": 0.090702434813625,
+  "difference": -0.004655459073259843,
+  "low": -0.009888618515590126,
+  "high": 0.0004958118866930335,
+  "ratio": 0.9486732734041169,
+  "ratio_low": 0.8914807521226152,
+  "ratio_high": 1.0055686632483938
+ },
+ "diabetes": {
+  "people": 5747,
+  "tested": 2061,
+  "tested_back": 0.08502357071977214,
+  "untested_back": 0.0948585001551818,
+  "difference": -0.009834929435409659,
+  "low": -0.025820242044125006,
+  "high": 0.006060828702593904,
+  "ratio": 0.8963199985312817,
+  "ratio_low": 0.7356272566590996,
+  "ratio_high": 1.0650838732532861
+ },
+ "other": {
+  "people": 64215,
+  "tested": 10782,
+  "tested_back": 0.0870135114522428,
+  "untested_back": 0.08969717240646144,
+  "difference": -0.002683660954218639,
+  "low": -0.009308977640935481,
+  "high": 0.004319581373614094,
+  "ratio": 0.9700808745446549,
+  "ratio_low": 0.8968851415412995,
+  "ratio_high": 1.0484069069322333
+ },
+ "apart_before": 17,
+ "apart_after": 0,
+ "worst_after": 0.03764051987566153,
+ "things_compared": 47,
+ "chance_range": [
+  8.31058064806903e-07,
+  0.7660538908400956
+ ],
+ "e_value": 1.219253613673878,
+ "e_value_edge": 1.0
+}
