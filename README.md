@@ -20,7 +20,7 @@ This is the part I would want somebody to ask me about. I took what was already 
 
 I left out anything that could have happened because of the test, like changing their medicines. If the test works by getting the medicines changed, and I adjust for the medicines, then I have adjusted away the answer.
 
-I worked it out a second way with ordinary regression and got 0.4 fewer in every 100. Adding length of stay gave 0.5 fewer, and that range only just touches zero. For people who came in because of their diabetes it was 1 fewer, and with only 5,747 of them the range is wide. They all lean the same way, so there might be something small in there, and this data cannot settle it.
+I worked it out a second way with ordinary regression and got 0.4 fewer in every 100. Adding length of stay gave 0.5 fewer, and that range only just touches zero. For people who came in because of their diabetes it was 1 fewer, and with only 5,747 of them the range is wide. They all lean the same way, so there might be something small in there, and this data cannot settle it. The plan also promised an E-value, which says how strong something hidden would have to be to explain the result away. It is 1.2 for the gap itself and 1 for the edge of the range, which means nothing hidden is needed at all.
 
 ## What it cannot prove
 
