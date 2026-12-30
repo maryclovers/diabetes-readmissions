@@ -1,4 +1,6 @@
-# Who comes back to hospital
+# Diabetes Readmission Study
+
+**Who comes back to hospital.**
 
 I wanted to know if checking a diabetic patient's HbA1c while they are in hospital goes with fewer of them coming back within 30 days. It makes sense that it would. Somebody looks at their sugar properly, the medicines get sorted out, they go home in better shape. I had 69,962 patients to look at, and I could not show that it does.
 
